@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    font-family: sans-serif;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, rgb(40, 44, 52), #070707, rgb(100, 149, 237));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin: 10px 3px;
+    border: 1px solid rgb(0, 47, 189);
+}
+
+.bnt1 {
+    background: linear-gradient(rgb(12, 12, 12), rgb(8, 8, 8));
+}
+
+.bnt2 {
+    background: linear-gradient(rgb(90, 209, 233), rgb(63, 179, 208));
+}
+
+.bnt3 {
+    background: linear-gradient(rgb(75, 74, 74), rgb(230, 230, 230));
+}
+
+button:hover {
+    cursor: pointer;
+    box-shadow: 0 0 10px 0 rgb(230, 103, 230);
+}
+
+i {
+    width: 20px;
+    height: 20px;
+    margin: 10px;
+    color: rgb(123, 26, 109);
+    transition: 1s;
+}
+
+.icons {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    left: 0;
+}
+
+i:hover {
+    cursor: pointer;
+    color: rgba(254, 97, 97, 0.6);
+}
+
+h1 {
+    color: white;
+    font-size: 60px;
+    margin-bottom: 30px;
+    transition: 1s;
+}
+
+.inp {
+    outline: none;
+    border-radius: 23px;
+    background: black;
+    color: white;
+    width: 300px;
+    border: none;
+    position: relative;
+    transition: 1s;
+    height: 40px;
+    font-size: 16px;
+    padding-left: 5px;
+}
+
+.bnt4 {
+    background: rgb(133, 28, 145);
+    border: none;
+    border-radius: 18px;
+    color: black;
+    width: 150px;
+    height: 35px;
+    margin: 0;
+    position: absolute;
+    font-size: 18px;
+    transition: 1s;
+}
+
+.bnt4:hover {
+    box-shadow: 3px 3px 10px 0 white;
+}
+
+p {
+    color: rgba(200, 200, 200, 0.6);
+}
+
+#clock {
+    transition: 1s;
+    color: white;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    font-size: 18px;
+    padding: 5px;
+    width: 13%;
+    margin: 5px;
+    text-align: center;
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.9;
+}
+
+.task1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    transition: 1s;
+}
+
+.task {
+    border-radius: 25px;
+    background: black;
+    color: rgba(200, 255, 200, 0.6);
+}
+
+/* Styling for navbar */
+.navbar {
+    margin: 0;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-light .navbar-brand {
+    color: rgb(180, 36, 140);
+    font-size: 24px;
+}
+
+.navbar-nav .nav-link {
+    color: rgb(143, 36, 118);
+    margin: 0 10px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: rgba(254, 97, 97, 0.6);
+}
+
+.navbar-toggler-icon {
+    background-color: rgb(179, 22, 168);
+}
+
+.btn-outline-primary {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: rgb(114, 32, 96);
+}
+
+.btn-outline-primary:hover {
+    background: rgba(254, 97, 97, 0.6);
+    color: white;
+}
+h1 {
+  overflow: hidden;
+  border-right: .15em solid #00796b;
+  white-space: nowrap;
+  margin: 0 auto;
+  letter-spacing: .1em;
+  animation: typing 3s steps(30, end), blink .75s step-end infinite;
+  width: fit-content;
+  color: #001679;
+  font-size: 3rem;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 50% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+

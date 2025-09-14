@@ -1,0 +1,31 @@
+h1 {
+  text-align: center;
+  margin-top: 40px;
+}
+
+#erromessage {
+  color: red;
+}
+
+.action {
+  width: 120px;
+  height: 40px;
+}
+
+#checkbox {
+  border: solid 1px blue;
+  margin-left: 30px;
+  margin-top: 10px;
+}
+
+.edit {
+  border: solid 2px black;
+}
+
+.noedit {
+  background-color: #eaeaea;
+}
+
+.crossed {
+  text-decoration: line-through;
+}
